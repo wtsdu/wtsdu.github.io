@@ -16,12 +16,12 @@ const instructors = [
         ],
     },
     {
-        name: "Chris Ward 3rd Dan",
-        picture: '/images/chris.png',
+        name: "Chris Ward 4th Dan",
+        picture: '/images/chris.jpeg',
         bio: [
             'Began training in Tang Soo Do in 1990 and was awarded his 1st dan in 1998, under Grandmaster Kang Uk Lee.',
             '',
-            'Kyo Sa Ward has been teaching in the Oxford area since 2023 and is England\'s senior instructor for the WTSDU. National champion from 2016 to 2024 and international competition gold and silver medallist in the 2025 ITSDF World Championship.',
+            'Sa Bom Nim Ward has been teaching in the Oxford area since 2023 and is England\'s senior instructor for the WTSDU. National champion from 2016 to 2024 and international competition gold and silver medallist in the 2025 ITSDF World Championship.',
         ],
     },
     {
@@ -77,7 +77,9 @@ const instructors = [
         name: 'Stuart Dimond 2nd Dan',
         picture: '/images/stuart.png',
         bio: [
+            'Started Training with Master Houghton in 1991. Took a short sabbatical in 1994, resumed training in 2016. Have a particular love for Hyungs, the history and finding applications for the movements.',
             '',
+            'Outside from Tang Soo Do, I\'m a bit of a fantasy geek and love a good ARPG',
         ],
     },
 ];
