@@ -1,57 +1,47 @@
 [
   {
-    "date": "2026-03-04",
-    "event": "WTSDU (Wales) Spring Grading",
-    "location": "Llandough Memorial Hall"
-  },
-  {
-    "date": "2026-04-26",
-    "event": "WTSDU Seminar",
-    "location": "Oxford/Chippenham"
-  },
-  {
-    "date": "2026-05-02",
-    "event": "UK Martial Arts Show",
-    "location": "Doncaster Dome"
-  },
-  {
-    "date": "2026-05-23",
-    "event": "WTSDU (Oxford) Grading",
+    "date": "2027-03-20",
+    "event": "Oxford Gup Shim Sa Grading",
     "location": "Oxford"
   },
   {
-    "date": "2026-06-06",
-    "event": "Llandough Fete Demonstration",
-    "location": "Llandough"
-  },
-  {
-    "date": "2026-06-27",
-    "event": "WTSDU Masters Grading",
-    "location": "Oxford"
-  },
-  {
-    "date": "2026-07-04",
-    "event": "WTSDU (Wales) Summer Grading",
-    "location": "Llandough Memorial Hall"
-  },
-  {
-    "date": "2026-09-13",
-    "event": "WTSDU Seminar",
-    "location": "Llandough Memorial Hall"
-  },
-  {
-    "date": "2026-10-30",
-    "event": "1st WTSDU Open Championships",
+    "date": "2027-04-17",
+    "event": "Senior Grading in Wales",
     "location": "Wales"
   },
   {
-    "date": "2026-11-28",
-    "event": "WTSDU (Wales & Oxford) Autumn Grading",
-    "location": "TBD Venue Wales"
+    "date": "2027-04-24",
+    "event": "Traditional TSD Championships",
+    "location": "Cardiff"
   },
   {
-    "date": "2026-12-05",
-    "event": "WTSDU Christmas Meal",
+    "date": "2027-05-01",
+    "event": "UK Martial Arts Show – 4 Demo",
+    "location": "Doncaster Dome"
+  },
+  {
+    "date": "2027-05-15",
+    "event": "Dragon Championships",
+    "location": "Bristol"
+  },
+  {
+    "date": "2027-09-18",
+    "event": "Dragon Championships",
+    "location": "Bristol"
+  },
+  {
+    "date": "2027-10-16",
+    "event": "WTSDU 1st Championships",
+    "location": "TBD"
+  },
+  {
+    "date": "2027-10-30",
+    "event": "Neath Invitational Championships (Provisional)",
+    "location": "Neath"
+  },
+  {
+    "date": "2027-11-06",
+    "event": "Hwa Rang Tang Soo Do Championship",
     "location": "TBD"
   }
 ]
