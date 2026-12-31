@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/static/css/main.38f01a79.css",
+    "main.js": "/static/js/main.c4bb7388.js",
+    "static/js/453.cbca2fcd.chunk.js": "/static/js/453.cbca2fcd.chunk.js",
+    "static/media/bg1.png": "/static/media/bg1.aecd43fa5e254f60add7.png",
+    "static/media/wtsdu-badge.png": "/static/media/wtsdu-badge.a8fbf47e8de64bcb67db.png",
+    "index.html": "/index.html",
+    "main.38f01a79.css.map": "/static/css/main.38f01a79.css.map",
+    "main.c4bb7388.js.map": "/static/js/main.c4bb7388.js.map",
+    "453.cbca2fcd.chunk.js.map": "/static/js/453.cbca2fcd.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.38f01a79.css",
+    "static/js/main.c4bb7388.js"
+  ]
+}
