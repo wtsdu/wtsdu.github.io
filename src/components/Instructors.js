@@ -61,6 +61,15 @@ const instructors = [
         ],
     },
     {
+        name: 'Stuart Dimond 3rd Dan',
+        picture: '/images/stuart.png',
+        bio: [
+            'Started Training with Master Houghton in 1991. Took a short sabbatical in 1994, resumed training in 2016. Have a particular love for Hyungs, the history and finding applications for the movements.',
+            '',
+            'Outside from Tang Soo Do, I\'m a bit of a fantasy geek and love a good ARPG',
+        ],
+    },
+    {
         name: 'Emma Mudie 2nd Dan',
         picture: '/images/emma.jpeg',
         bio: [
@@ -71,15 +80,6 @@ const instructors = [
             'Based in Wales, Emma aims to begin offering remote instruction and in-person seminars, sharing her passion for Tang Soo Do and self-defence with new communities.',
             '',
             'With over two decades of experience delivering safety and wellbeing education in schools and communities, Emma holds both a Postgraduate Diploma in Education and a Master’s degree in Education. Her teaching philosophy blends the discipline of Tang Soo Do with values of respect, courage, and personal growth — helping every student build strength, confidence, and resilience in body and mind',
-        ],
-    },
-    {
-        name: 'Stuart Dimond 3rd Dan',
-        picture: '/images/stuart.png',
-        bio: [
-            'Started Training with Master Houghton in 1991. Took a short sabbatical in 1994, resumed training in 2016. Have a particular love for Hyungs, the history and finding applications for the movements.',
-            '',
-            'Outside from Tang Soo Do, I\'m a bit of a fantasy geek and love a good ARPG',
         ],
     },
 ];
